@@ -1,0 +1,9 @@
+¿Cómo podrían las APIs ayudar a que las comunidades compartan información, reportes o alertas de manera organizada?
+
+Son perfectas para compartir información ya que funcionan como un buzon inteligente, reciben los reportes de los
+vecinos como daños y alertas, lo guardan de forma ordenada con fecha y categoria, y pueden avisar a todos en tiempo real
+Así se evita el desorden de los grupos de WhatsApp y todos los vecinos pueden ver la información importante de forma limpia y organizada.
+
+Además, esto funciona igualito a una red social como Instagram o Facebook, donde cada reporte es como una publicación que todos pueden comentar o reaccionar para apoyar la causa.
+Al final, el servidor se encarga de acomodar todo automáticamente en la pantalla para que no toque estar buscando entre miles de mensajes viejos. 
+Es una forma súper bacana de usar la tecnología para que el barrio esté seguro y conectado sin complicarse la vida.

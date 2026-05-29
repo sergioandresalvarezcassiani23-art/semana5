@@ -1,0 +1,16 @@
+Explicación de la ruta POST reporte
+
+-¿Qué hace esta ruta?
+
+Esta es una ruta de tipo POST, o sea que no es para pedir información como las GET, sino para recibir datos que el usuario manda desde afuera como desde un formulario.
+El código agarra lo que viene en el cuerpo del mensaje con "req.body.mensaje" y después el servidor responde con un JSON que dice que todo llegó bien, 
+mostrando el texto "Reporte recibido" y repitiendo el mensaje que mandamos.
+
+-¿Para qué sirve en una aplicación comunitaria?
+
+En una app de la comunidad como para el barrio o un conjunto de vecinos, esto serviría muchísimo para:
+
+- Reportar problemas, Por ejemplo si un vecino quiere avisar que se dañó un poste de luz o que hay un hueco en la calle.
+- Buzón de quejas o sugerencias, Para que la gente mande ideas o reclamos a los administradores de forma digital.
+- Alertas, Para avisar rápido sobre alguna emergencia o algo raro que esté pasando en la zona.
+
